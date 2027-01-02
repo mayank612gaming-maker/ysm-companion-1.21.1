@@ -1,0 +1,18 @@
+{
+  "entity.aicompanion.companion": "AI Player Companion",
+  "item.aicompanion.companion_crystal": "AI Companion Crystal",
+  "item.aicompanion.companion_whistle": "AI Recall Whistle",
+  "item.aicompanion.mining_stick": "AI Mining Stick",
+  "item.aicompanion.home_stick": "AI Home Stick",
+  "screen.aicompanion.companion": "AI Companion",
+  "screen.aicompanion.home_stick": "AI Home Controls",
+  "screen.aicompanion.models": "AI Companion 3D Models",
+  "screen.aicompanion.ai_settings": "AI Brain & API Settings",
+  "category.aicompanion.keys": "AI Player Companion",
+  "key.aicompanion.recall": "AI: Recall Companion",
+  "key.aicompanion.toggle_box_mining": "AI: Start / Stop Box Mining",
+  "key.aicompanion.cycle_box_depth": "AI: Cycle Box Depth (1-10)",
+  "key.aicompanion.cycle_home_up": "AI: Home Box Up Height",
+  "key.aicompanion.cycle_home_down": "AI: Home Box Down Depth",
+  "key.aicompanion.toggle_go_home": "AI: Toggle Go Home / Come"
+}

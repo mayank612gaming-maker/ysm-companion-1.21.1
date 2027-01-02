@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "aicompanion",
+  "version": "${version}",
+  "name": "AI Player Companion",
+  "description": "Advanced Human-Like AI Player Companion Mod for Minecraft 1.21.1 Fabric. Chat naturally in English, Hindi & Hinglish by calling her name anywhere in chat, rename freely, talk like a real female gaming partner (Cloud/Local LLM + Smart Offline AI Brain), PvP strafing & creeper kiting, 27 real YSM 3D models + size 1-3 blocks, mining, home zone & bed sleep.",
+  "authors": [
+    "Mayank"
+  ],
+  "license": "MIT",
+  "icon": "assets/aicompanion/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mayank.aicompanion.AiCompanionMod"
+    ],
+    "client": [
+      "com.mayank.aicompanion.client.AiCompanionClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
